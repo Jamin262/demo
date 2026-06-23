@@ -1,3 +1,11 @@
-node_modules/
+# 屏蔽所有离线安装包、备份
+*.tar.gz
+*.tgz
+*.zip
+*.iso
+# 业务目录排除
+harbor/
+jenkins/
+# 系统缓存
 .DS_Store
-dist/
+*.log
